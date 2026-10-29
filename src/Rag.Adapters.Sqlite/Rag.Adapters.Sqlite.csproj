@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A separate project because it brings a dependency:
+       the pipeline never sees Microsoft.Data.Sqlite. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite"
+                      Version="10.0.14" />
+    <ProjectReference
+      Include="..\Rag.Pipeline\Rag.Pipeline.csproj" />
+  </ItemGroup>
+
+</Project>

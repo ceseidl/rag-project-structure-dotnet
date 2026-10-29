@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project
+      Path="src/Rag.Pipeline/Rag.Pipeline.csproj" />
+    <Project
+      Path="src/Rag.Adapters.Offline/Rag.Adapters.Offline.csproj" />
+    <Project
+      Path="src/Rag.Adapters.Sqlite/Rag.Adapters.Sqlite.csproj" />
+    <Project
+      Path="src/Rag.Adapters.OpenAI/Rag.Adapters.OpenAI.csproj" />
+    <Project
+      Path="src/Rag.Host/Rag.Host.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project
+      Path="tests/Rag.Tests/Rag.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Any OpenAI-compatible endpoint: Ollama, Azure OpenAI,
+       OpenAI. The pipeline never sees the OpenAI SDK. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI"
+                      Version="10.11.0" />
+  </ItemGroup>
+
+</Project>

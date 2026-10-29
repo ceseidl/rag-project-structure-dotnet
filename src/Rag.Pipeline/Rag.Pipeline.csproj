@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The pipeline knows abstractions only: no provider SDK,
+       no database driver, no ASP.NET Core. -->
+  <ItemGroup>
+    <PackageReference
+      Include="Microsoft.Extensions.AI.Abstractions"
+      Version="10.11.0" />
+    <PackageReference Include="Microsoft.Extensions.Options"
+                      Version="10.0.14" />
+    <PackageReference
+      Include="Microsoft.Extensions.Logging.Abstractions"
+      Version="10.0.14" />
+  </ItemGroup>
+
+</Project>

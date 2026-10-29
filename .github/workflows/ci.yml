@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Build
+        run: dotnet build --nologo -warnaserror
+
+      - name: Test (every stage, offline)
+        run: dotnet test --no-build --nologo
+
+      - name: Retrieval gate, in memory and SQLite
+        run: |
+          run="dotnet run --no-build --project src/Rag.Host --"
+          $run eval 2>/dev/null | tee memory.txt
+          $run eval --VectorStore:Provider=Sqlite \
+            2>/dev/null | tee sqlite.txt
+          grep -q "hit rate 100 %" memory.txt
+          diff memory.txt sqlite.txt

@@ -1,0 +1,50 @@
+[
+  {
+    "question": "When is the delivery fee refunded?",
+    "expected": "40 minutes"
+  },
+  {
+    "question": "When is a missing item refunded?",
+    "expected": "5 business days"
+  },
+  {
+    "question": "Who handles chargebacks?",
+    "expected": "finance team"
+  },
+  {
+    "question": "What is the delivery radius of a store?",
+    "expected": "5 km radius"
+  },
+  {
+    "question": "What happens to the radius during rain?",
+    "expected": "drops to 3 km"
+  },
+  {
+    "question": "What is the minimum order for delivery?",
+    "expected": "30 reais"
+  },
+  {
+    "question": "What temperature must the oven stone reach?",
+    "expected": "430 degrees"
+  },
+  {
+    "question": "Who pays the technician visit?",
+    "expected": "paid by the franchise"
+  },
+  {
+    "question": "Does the pesto contain nuts?",
+    "expected": "cashew"
+  },
+  {
+    "question": "What happens when an allergen label is missing?",
+    "expected": "blocking issue"
+  },
+  {
+    "question": "When is the last order on Christmas Eve?",
+    "expected": "9 pm"
+  },
+  {
+    "question": "Can staff accept late orders by phone?",
+    "expected": "by phone either"
+  }
+]
